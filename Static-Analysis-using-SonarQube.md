@@ -38,3 +38,42 @@ As we see from the Analysis, the test is passed and the project contains 3 bugs 
 
 ## Bugs :
 ![](https://i.imgur.com/uJG65C4.jpg)
+We have 3 bugs to be fixed: 
+- The first two bugs can be fixed by adding "alt" attribute  to the Images tags 
+      * In general, The required alt attribute specifies an alternate text for an image if the image cannot be displayed
+       ** Common reasons for that include:**
+            * The image can no longer be found
+            * Visually impaired users using a screen reader software
+            * Images loading is disabled, to reduce data consumption on mobile phones
+            * Empty alt attributes are not allowed
+       ### Example: 
+	**Noncompliant Code Example:**
+
+         `<img src="foo.png" />`
+
+         `<img src="foo.png" alt="" /> `
+	**Compliant Solution:**
+**<img src="foo.png" alt="Some textual description of foo.png" />**
+
+        ### Solution:
+`Before : <img id="pic" [src]="url" height="400" width="400"><br/>`
+
+`After :<img id="pic" alt="description of image" [src]="url" height="400" width="400"><br/>`
+
+
+-The third bug can be fixed by removing the  function that doesn’t return anything 
+     * In general, The output of functions that don't return anything should not be used
+
+**Exemple :**
+**Noncompliant Code Example:**
+`function foo() {`
+  `console.log("Hello, World!");`
+`}`
+`a = foo();`
+
+**Compliant Solution**
+`function foo() {`
+  `console.log("Hello, World!");`
+`}`
+`a = foo();`
+
