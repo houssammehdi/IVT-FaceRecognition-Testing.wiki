@@ -52,9 +52,9 @@ We have 3 bugs to be fixed:
 
 	**Noncompliant Code Example:**
 
-         `<img src="foo.png" />`
+         <img src="foo.png" />
 
-         `<img src="foo.png" alt="" /> `
+         <img src="foo.png" alt="" /> 
 	**Compliant Solution:**
 
          `**<img src="foo.png" alt="Some textual description of foo.png" />**`
