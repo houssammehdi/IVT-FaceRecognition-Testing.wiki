@@ -10,8 +10,11 @@ SonarQube analysis can be easily executed using SonarTS
 4. In your project, make sure to have typescript as a project dependency or dev dependency. If it's not the case, add it : 
 
 `cd your-project-folder`
+
 `npm install -D typescript`
+
 `npm install -D sonarqube-scanner`
+
 5. Run your analysis with the SonarQube Scanner by executing the following command from the root directory of the project:  
              sonar-scanner 
 6. Open the dashboard http://localhost:9000/, where the project 
