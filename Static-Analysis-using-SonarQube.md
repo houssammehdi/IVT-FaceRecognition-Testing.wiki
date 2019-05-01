@@ -23,7 +23,7 @@ SonarQube analysis can be easily executed using SonarTS
 ***
 > Please note that  You should work with our GitHub repository by creating a local clone (https://github.com/houssam98/FaceRecognition)
 
-
+# Analysis :
 
 ### Static Analysis:
 Static program analysis is the analysis of computer software that is performed without executing programs. The process provides an understanding of the code structure and can help to ensure that the code adheres to industry standards
