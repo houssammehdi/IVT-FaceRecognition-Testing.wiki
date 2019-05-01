@@ -1,4 +1,4 @@
-# Guide for Starting SonarQube and Analysis  :
+![](https://imgur.com/a/UukdVJ1)# Guide for Starting SonarQube and Analysis  :
 ### - SonarQube 
 Start  SonarQube and wait until the three main components (Compute engine, Search server, Web server) of the SonarQube server are ready.
 Open the site http://localhost:9000/ in the browser, where you can see the (currently empty) SonarQube dashboard.
