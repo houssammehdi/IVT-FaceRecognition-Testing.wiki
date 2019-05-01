@@ -101,5 +101,29 @@ As we see here, the number of bugs was 3 and after fixing the reported bugs we d
 
 ## Code smells: 
 
+![](https://i.imgur.com/90bA0ap.jpg)
+
+* Some of the code smell can be fixed by removing the "align" attribute from the HTML code 
+    - With the advent of HTML5, many old attributes were deprecated. To ensure the best user experience, deprecated attributes should not be used. This rule checks for the following deprecated attributes, where CSS should be used instead.
+       **Solution: **
+         
+          1) add id’s to the tags in the HTML code  
+          2) add "align" attribute in the style file (.css file)
+          Example : 
+             Exmp.Html : <div class="container" id=”container1”>
+             Exmp.css : #container1{align="center"}
+
+   
+
+* We have also empty block code smell. They are useless and prevent readability of the code. They should be removed or completed with real code.
+
+
+### Analysis after fixing code smells :
+
+![](https://i.imgur.com/FMcbvsa.jpg)
+As we see, the number of code smell is 0.
+
+![](https://i.imgur.com/0Ll8XiM.jpg)
+
 
 
