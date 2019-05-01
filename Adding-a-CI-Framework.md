@@ -68,3 +68,12 @@ config.capabilities = {
 ![](https://i.imgur.com/jPTF6FV.jpg)
 
 ## Now everything is ready, we have added Travis CI to our project with a successful build!
+```
+Jasmine started
+ workspace-project App
+   ✓ should display welcome message
+Executed 1 of 1 spec SUCCESS in 1 sec.
+[15:10:36] I/launcher - 0 instance(s) of WebDriver still running
+[15:10:36] I/launcher - chrome #01 passed
+The command "npm run e2e -- --protractor-config=e2e/protractor-ci.conf.js" exited with 0.
+```
