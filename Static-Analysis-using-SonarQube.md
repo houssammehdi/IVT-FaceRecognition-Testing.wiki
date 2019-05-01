@@ -33,4 +33,8 @@ SonarQube is a code quality management platform. It can check coding conventions
 
 When we applied Static Analysis using SonarQube tool on our age-recognition project, the analysis is showed up on the SonarQube dashboard where we could see the bugs and code smells we have.
 ![](https://i.imgur.com/XuoRu7S.jpg)
+As we see from the Analysis, the test is passed and the project contains 3 bugs and 9 code smells.
 
+
+## Bugs :
+![]((https://i.imgur.com/uJG65C4.jpg))
