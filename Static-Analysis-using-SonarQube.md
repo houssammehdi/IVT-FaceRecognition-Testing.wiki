@@ -42,7 +42,9 @@ We have 3 bugs to be fixed:
 * The first two bugs can be fixed by adding "alt" attribute  to the Images tags  
 
     -  In general, The required alt attribute specifies an alternate text for an image if the image cannot be displayed
+
      **Common reasons for that include:**
+
          1. The image can no longer be found
          2. Visually impaired users using a screen reader software
          3. Images loading is disabled, to reduce data consumption on mobile phones
@@ -55,12 +57,12 @@ We have 3 bugs to be fixed:
          `<img src="foo.png" alt="" /> `
 	**Compliant Solution:**
 
-`**<img src="foo.png" alt="Some textual description of foo.png" />**`
+         `**<img src="foo.png" alt="Some textual description of foo.png" />**`
 
-        ### Solution:
-`Before : <img id="pic" [src]="url" height="400" width="400"><br/>`
+       ** Solution:
+          `Before : <img id="pic" [src]="url" height="400" width="400"><br/>`
 
-`After :<img id="pic" alt="description of image" [src]="url" height="400" width="400"><br/>`
+          `After :<img id="pic" alt="description of image" [src]="url" height="400" width="400"><br/>`
 
 
 -The third bug can be fixed by removing the  function that doesn’t return anything 
