@@ -91,3 +91,15 @@ We have 3 bugs to be fixed:
 
             foo();
 
+### Analysis after fixing bugs: 
+***
+![](https://i.imgur.com/5xgTsCU.jpg)
+As we see here, the number of bugs was 3 and after fixing the reported bugs we don’t have any bugs remain .
+
+![](https://i.imgur.com/KUVWSqB.jpg)
+
+
+## Code smells: 
+
+
+
