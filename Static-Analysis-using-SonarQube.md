@@ -32,5 +32,5 @@ Static program analysis is the analysis of computer software that is performed w
 SonarQube is a code quality management platform. It can check coding conventions, duplicated code, test coverage, code complexity, potential bugs, and vulnerabilities. It stores the results of previous analyses in a database, making it possible to produce reports and evolution graphs.
 
 When we applied Static Analysis using SonarQube tool on our age-recognition project, the analysis is showed up on the SonarQube dashboard where we could see the bugs and code smells we have.
-[Imgur](https://i.imgur.com/XuoRu7S.jpg)
+![](https://i.imgur.com/XuoRu7S.jpg)
 
