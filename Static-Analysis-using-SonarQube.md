@@ -60,15 +60,15 @@ We have 3 bugs to be fixed:
         <img src="foo.png" alt="Some textual description of foo.png" />
 
 
-        **Solution:**
+  **Solution:**
 
             Before : <img id="pic" [src]="url" height="400" width="400"><br/>
             After :<img id="pic" alt="description of image" [src]="url" height="400" width="400"><br/>
 
 
 
--The third bug can be fixed by removing the  function that doesn’t return anything 
-     * In general, The output of functions that don't return anything should not be used
+* The third bug can be fixed by removing the  function that doesn’t return anything 
+     - In general, The output of functions that don't return anything should not be used
 
 **Exemple :**
 **Noncompliant Code Example:**
