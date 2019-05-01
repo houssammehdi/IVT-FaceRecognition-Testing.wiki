@@ -25,5 +25,5 @@ SonarQube analysis can be easily executed using SonarTS
 
 
 ***
-Please note that  You should work with our GitHub repository by creating a local clone (https://github.com/houssam98/FaceRecognition)
+> Please note that  You should work with our GitHub repository by creating a local clone (https://github.com/houssam98/FaceRecognition)
 
