@@ -20,10 +20,17 @@ SonarQube analysis can be easily executed using SonarTS
 6. Open the dashboard http://localhost:9000/, where the project 
 7. Age-recognition project should appear if the analysis was successful.
 
-
-
-
-
 ***
 > Please note that  You should work with our GitHub repository by creating a local clone (https://github.com/houssam98/FaceRecognition)
+
+
+
+### Static Analysis:
+Static program analysis is the analysis of computer software that is performed without executing programs. The process provides an understanding of the code structure and can help to ensure that the code adheres to industry standards
+
+### Static Analysis tool : 
+SonarQube is a code quality management platform. It can check coding conventions, duplicated code, test coverage, code complexity, potential bugs, and vulnerabilities. It stores the results of previous analyses in a database, making it possible to produce reports and evolution graphs.
+
+When we applied Static Analysis using SonarQube tool on our age-recognition project, the analysis is showed up on the SonarQube dashboard where we could see the bugs and code smells we have.
+![](https://imgur.com/XuoRu7S)
 
