@@ -120,6 +120,9 @@ As we see here, the number of bugs was 3 and after fixing the reported bugs we d
 
 ### Analysis after fixing code smells :
 
+***
+
+
 ![](https://i.imgur.com/FMcbvsa.jpg)
 As we see, the number of code smell is 0.
 
