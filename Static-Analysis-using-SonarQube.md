@@ -58,9 +58,7 @@ We have 3 bugs to be fixed:
 	**Compliant Solution:**
 
         <img src="foo.png" alt="Some textual description of foo.png" />
-
-    
-      **Solution:**
+        **Solution:**
 
           Before : <img id="pic" [src]="url" height="400" width="400"><br/>
           After :<img id="pic" alt="description of image" [src]="url" height="400" width="400"><br/>
