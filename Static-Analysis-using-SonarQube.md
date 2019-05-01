@@ -70,16 +70,16 @@ We have 3 bugs to be fixed:
 * The third bug can be fixed by removing the  function that doesn’t return anything 
      - In general, The output of functions that don't return anything should not be used
 
-**Exemple :**
-**Noncompliant Code Example:**
-`function foo() {`
-  `console.log("Hello, World!");`
-`}`
-`a = foo();`
+   
+       **Noncompliant Code Example:**
+          function foo() {
+           console.log("Hello, World!");
+            }
+            a = foo();
 
-**Compliant Solution**
-`function foo() {`
-  `console.log("Hello, World!");`
-`}`
-`a = foo();`
+       **Compliant Solution**
+          function foo() {
+            console.log("Hello, World!");
+             }
+           foo();
 
