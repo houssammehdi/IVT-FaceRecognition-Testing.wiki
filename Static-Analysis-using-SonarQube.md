@@ -73,21 +73,21 @@ We have 3 bugs to be fixed:
    
        **Noncompliant Code Example:**
       
-         function foo() {
+           function foo() {
 
             console.log("Hello, World!");
 
              }
 
-         a= foo();
+           a= foo();
 
        **Compliant Solution**
 
-       function foo() {
+           function foo() {
 
-            console.log("Hello, World!");
+              console.log("Hello, World!");
 
              }
 
-        foo();
+            foo();
 
