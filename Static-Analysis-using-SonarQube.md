@@ -40,11 +40,17 @@ As we see from the Analysis, the test is passed and the project contains 3 bugs 
 ![](https://i.imgur.com/uJG65C4.jpg)
 We have 3 bugs to be fixed: 
 - The first two bugs can be fixed by adding "alt" attribute  to the Images tags 
+
       * In general, The required alt attribute specifies an alternate text for an image if the image cannot be displayed
+
        ** Common reasons for that include:**
+
             * The image can no longer be found
+
             * Visually impaired users using a screen reader software
+
             * Images loading is disabled, to reduce data consumption on mobile phones
+
             * Empty alt attributes are not allowed
        ### Example: 
 	**Noncompliant Code Example:**
