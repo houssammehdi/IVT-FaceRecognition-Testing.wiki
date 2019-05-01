@@ -37,4 +37,4 @@ As we see from the Analysis, the test is passed and the project contains 3 bugs 
 
 
 ## Bugs :
-![]((https://i.imgur.com/uJG65C4.jpg))
+![](https://i.imgur.com/uJG65C4.jpg)
