@@ -72,14 +72,23 @@ We have 3 bugs to be fixed:
 
    
        **Noncompliant Code Example:**
+
       `    function foo() {`
+
            `console.log("Hello, World!");`
+
             `}`
+
             `a = foo();`
 
+
        **Compliant Solution**
+
         `  function foo() {`
+
             `console.log("Hello, World!");`
+
              `}`
+
            `foo();`
 
