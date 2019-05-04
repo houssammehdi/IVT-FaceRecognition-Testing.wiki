@@ -1,5 +1,7 @@
 # Adding Continuous Integration: Travis CI 
 
+**Author:** Houssam Mehdi
+
 ## Create .travis.yml in the project root with the following configuration:
 
 ```
