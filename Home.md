@@ -1,5 +1,7 @@
 **Welcome to the IVT-FaceRecognition-Testing wiki!**
 
+Author: Houssam Mehdi
+
 FaceRecognition is an Angular web application that works with the Face API provided by Microsoft Cognitive Services.
 
 We have different features that we can work with:
