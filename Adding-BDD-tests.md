@@ -1,5 +1,7 @@
 # Adding BDD tests: Jasmine framework + Karma test runner
 
+**Author:** Houssam Mehdi
+
 Angular CLI is configured to download and install everything we need for the Jasmine framework when a project is created. 
 
 ## Starting Karma:
