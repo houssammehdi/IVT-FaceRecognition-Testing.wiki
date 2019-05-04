@@ -1,3 +1,6 @@
+### Author: Mahdi Karray
+
+
 # Guide for Starting SonarQube and Analysis  :
 ### - SonarQube 
 Start  SonarQube and wait until the three main components (Compute engine, Search server, Web server) of the SonarQube server are ready.
