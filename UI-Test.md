@@ -1,4 +1,4 @@
-# Face Detect UI Test Case
+# Face Detect UI Testing.
 
 **Author**: YASIR M. SULIMAN A.
 
