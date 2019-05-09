@@ -1,4 +1,4 @@
-**Author:** Houssam Mehdi
+**Author:** [Houssam Mehdi](https://github.com/houssam98)
 
 # Adding BDD tests: Jasmine framework + Karma test runner
 
