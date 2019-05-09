@@ -1,6 +1,6 @@
 # Face Detect UI Testing.
 
-**Author**: YASIR M. SULIMAN A.
+**Author**: [YASIR M. SULIMAN A.]( https://github.com/YasirKubarah)
 
 ***
 
