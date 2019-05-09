@@ -19,4 +19,4 @@ Selenium is a powerful tool automates browsers, what you do with it is entirely 
 ***
 
 
-
+Some of the testing scripts, and log files can be found [here ](https://github.com/houssam98/IVT-FaceRecognition-Testing/tree/master/UI%20Testing%20scripts)
