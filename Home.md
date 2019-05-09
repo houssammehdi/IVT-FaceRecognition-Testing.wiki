@@ -11,3 +11,24 @@ We have different features that we can work with:
 * **Train:** Training a model is possible on the Train section, where you can create a persongroup, and add persons to it. This person group can then be used for Face Identification.
 
 * **Face Identify:** Uploading an image to face identify and giving it a person group will return the name of the person on the image uploaded.
+
+## **Face Detection:**
+
+![face detect example](https://i.imgur.com/Ch5tDDG.jpg)
+
+<p align="center">
+  <img src="https://i.imgur.com/PoGBbdp.jpg">
+</p>
+
+## **Train for Identification:**
+
+<p align="center">
+  <img src="https://i.imgur.com/7t1NOR6.jpg">
+</p>
+
+
+## **Face Identify:**
+
+<p align="center">
+  <img src="https://i.imgur.com/uTJusZw.jpg">
+</p>
