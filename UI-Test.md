@@ -25,7 +25,7 @@ To be continue ....
 ### 2.1 Planing
 **2.1.1 Requirements and Specifications**
 [Client story](https://github.com/houssam98/IVT-FaceRecognition-Testing/wiki) 
-![user story - maual test 1](file:///C:/Users/YasirSuliman/OneDrive%20-%20Korm%C3%A1nyzati%20Informatikai%20Fejleszt%C3%A9si%20%C3%9Cgyn%C3%B6ks%C3%A9g/Desktop/6bf23a1165f35a3e0b27cdd2838de29a.0.png)
+![Client story - maual test 1](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/ClientStory-ManualTest/11a6d11126d50f04f123ea61efa4fe4c.0.png)
 
 To be continue ....
 ***
