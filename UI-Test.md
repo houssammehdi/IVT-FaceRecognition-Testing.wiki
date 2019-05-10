@@ -37,7 +37,7 @@ To be continue ....
 
 ![Client story - maual test 3](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/ClientStory-ManualTest/6bf23a1165f35a3e0b27cdd2838de29a.0.png)
 
-**2.2.3 Capture/Record Play/Verify Testing Approach**
+**2.2.3 Capture/Record-Play/Verify Testing Approach**
 
 **2.2.4 Keyword Testing Approach**
 
