@@ -16,9 +16,10 @@ Selenium is a powerful tool automates browsers, what you do with it is entirely 
 ### 1.2 Robot
 Robot Framework is a generic open source automation framework for acceptance testing, acceptance test driven development (ATDD), and robotic process automation (RPA). It has easy-to-use tabular test data syntax and it utilizes the keyword-driven testing approach. Its testing capabilities can be extended by test libraries implemented either with Python or Java, and users can create new higher-level keywords from existing ones using the same syntax that is used for creating test cases.Robot Framework is operating system and application independent. The core framework is implemented using Python and runs also on Jython (JVM) and IronPython (.NET). Robot Framework itself is open source software released under Apache License 2.0, and most of the libraries and tools in the ecosystem are also open source. 
 
+To be continue ....
+
 ***
 
-To be continue ....
 
 ## 2- Software Testing development.
 ### 2.1 Planing
