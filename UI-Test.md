@@ -25,7 +25,7 @@ Robot Framework is a generic open source automation framework for acceptance tes
 To be continue ....
 
 ## 2- Testing development.
-2.1 Planing
+### 2.1 Planing
 2.1.1 Requirements and Specifications
 Client story https://github.com/houssam98/IVT-FaceRecognition-Testing.wiki.git
 
