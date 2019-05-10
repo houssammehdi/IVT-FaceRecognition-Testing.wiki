@@ -7,7 +7,6 @@
 
 ## 1. Introduction
 
-***
 The process of software testing is becoming more and more complex due to new technologies and working methods and the increased complexity of IT systems. We are witnessing a significant development of testing perspectives, approaches, and techniques, the knowledge of which requires over-theoretical experience. 
 Below I will try to show some examples of GUI testing tools, frameworks and solutions.
 
