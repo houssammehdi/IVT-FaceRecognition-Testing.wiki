@@ -26,7 +26,7 @@ To be continue ....
 
 ## 2- Software Testing development.
 ### 2.1 Planing
-2.1.1 Requirements and Specifications
+**2.1.1 Requirements and Specifications**
 [Client story](https://github.com/houssam98/IVT-FaceRecognition-Testing/wiki) 
 
 Some of the [IVT-FaceRecognition-Testing](https://github.com/houssam98/IVT-FaceRecognition-Testing) scripts, log files, and multimedia can be found [here ](https://github.com/houssam98/IVT-FaceRecognition-Testing/tree/master/UI%20Testing%20scripts)
