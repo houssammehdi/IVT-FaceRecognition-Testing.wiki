@@ -43,6 +43,7 @@ Before running a recorded test, make sure the initial conditions are the same as
 
 
 **2.2.4 Keyword Testing Approach**
+In keyword-driven tests, every action to be performed (a mouse click, keystroke, and so on) is described by a keyword.
 
 ### 2.3 Evaluation
 
