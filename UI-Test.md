@@ -39,7 +39,7 @@ When test execution is started, the Robot framework first parses the test data. 
 ![Client story - maual test 3](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/ClientStory-ManualTest/6bf23a1165f35a3e0b27cdd2838de29a.0.png)
 
 **2.2.3 Capture/Record-Play/Verify Testing Approach**
-Before running a recorded test, make sure the initial conditions are the same as those when you started recording. For instance, a web test almost always requires that a web browser is running and the needed page is open. In our case, to launch the browser and open the tested web page, we use the Run Browser operation at the beginning of the test, then will start executing test commands, the test will simply repeat the recorded actions.
+Before running a recorded test, make sure the initial conditions are the same as those when you started recording. For instance, a web test almost always requires that a web browser is running and the needed page is open. In our case, to launch the browser and open the tested web page, we use the Run Browser operation at the beginning of the test, then will start executing test commands, the test will simply repeat the recorded actions, until the test ends.
 
 
 **2.2.4 Keyword Testing Approach**
