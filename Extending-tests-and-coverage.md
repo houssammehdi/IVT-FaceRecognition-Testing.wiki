@@ -77,3 +77,4 @@ For modern web application development, having [dozens](http://en.wikipedia.org/
 _We used_ :
 
  **ng test --no-watch --code-coverage** 
+![Console log](https://github.com/azeghost/ivt-lab/blob/master/59955994_1029319353943805_7498905653482618880_n.png?raw=true)
