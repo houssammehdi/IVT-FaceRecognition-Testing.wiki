@@ -41,11 +41,11 @@ To be continue ....
 
 **2.2.3 Capture/Record-Play/Verify Testing Approach**
 Before running a recorded test, make sure the initial conditions are the same as those when you started recording. For instance, a web test almost always requires that a web browser is running and the needed page is open. In our case, to launch the browser and open the tested web page, we use the Run Browser operation at the beginning of the test, then will start executing test commands, the test will simply repeat the recorded actions, until the test ends.
-
+![capture-play](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/captur-play.jpg)
 
 **2.2.4 Keyword Testing Approach**
 In keyword-driven tests, every action to be performed (a mouse click, keystroke, and so on) is described by a keyword.
-
+![capture-play-verify](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/captur-pla-verify.jpg)
 ### 2.3 Evaluation
 All the tests had been done in Local Machine Host Windows 10 x64 Education Edition build 16299 Chrome browser Version 74.0.3729.131 (Official Build) (64-bit) Angular-CL Local server, were 100% Successful.
 
