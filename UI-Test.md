@@ -25,7 +25,7 @@ To be continue ....
 ### 2.1 Planing
 **2.1.1 Requirements and Specifications**
 [Client story](https://github.com/houssam98/IVT-FaceRecognition-Testing/wiki) 
-The testing specifications is in the scope of the integration, dynamic verification of GUI behavior test cases, and black box testing. So, there is no need for further information about the internal structure or implemented classes. 
+The testing specifications is in the scope of the integration, dynamic verification of GUI behavior test cases, and black box testing. So, there is no need for further information about the internal structure or the implemented classes. 
 
 ### 2.2 Implementation and Execution
 
