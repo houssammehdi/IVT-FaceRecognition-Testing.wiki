@@ -52,12 +52,12 @@ In keyword-driven tests, every action to be performed (a mouse click, keystroke,
 
 ### 2.3 Evaluation
 All the tests results were 100% Successful, The test cases had been done, in Local Machine Host Windows 10 (x64) Education Edition, build 16299, Chrome browser - Version 74.0.3729.131 (Official Build) (64-bit)- Angular-CL Local server.
-Further testing need to be done with different hosts, operating systems, web-servers and browsers.
+Further testing need to be done with different hosts, operating systems, web-servers, and browsers.
 
 To be continue ....
 ***
 **Appendix:**
 
-Some of the [IVT-FaceRecognition-Testing](https://github.com/houssam98/IVT-FaceRecognition-Testing) scripts, log files, reports and multimedia can be found [here ](https://github.com/houssam98/IVT-FaceRecognition-Testing/tree/master/UI%20Testing%20scripts)
+Some of the [IVT-FaceRecognition-Testing](https://github.com/houssam98/IVT-FaceRecognition-Testing) scripts, log files, reports, and multimedia can be found [here ](https://github.com/houssam98/IVT-FaceRecognition-Testing/tree/master/UI%20Testing%20scripts)
 ***
 ![codes-scripts](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/codes.jpg)
