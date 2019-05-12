@@ -32,6 +32,8 @@ To be continue ....
  Is fast preliminary test for selective test cases before going more deeply (Go/Not Go)
   When test execution is started, the Robot framework first parses the test data. It then utilizes keywords provided by the test libraries to interact with the system under test. Libraries can communicate with the system either directly or using other test tools as drivers. Test execution is started from the command line. As a result you get report and log in HTML format as well as an XML output. These provide extensive look into what your system does.
 
+![smokeTest.jpg ](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/smokeTest.jpg)
+
 **2.2.2 Manual Test**
 ![Client story - maual test 1](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/ClientStory-ManualTest/11a6d11126d50f04f123ea61efa4fe4c.0.png)
 
