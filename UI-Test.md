@@ -47,6 +47,8 @@ Before running a recorded test, make sure the initial conditions are the same as
 In keyword-driven tests, every action to be performed (a mouse click, keystroke, and so on) is described by a keyword.
 
 ### 2.3 Evaluation
+All the tests had been done in Local Machine Host Windows 10 x64 Education Edition build 16299 Chrome browser Version 74.0.3729.131 (Official Build) (64-bit) Angular-CL Local server, were 100% Successful.
+
 
 To be continue ....
 ***
