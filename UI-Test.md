@@ -53,4 +53,3 @@ To be continue ....
 
 Some of the [IVT-FaceRecognition-Testing](https://github.com/houssam98/IVT-FaceRecognition-Testing) scripts, log files, and multimedia can be found [here ](https://github.com/houssam98/IVT-FaceRecognition-Testing/tree/master/UI%20Testing%20scripts)
 ***
-![scripts & codes](file:///C:/Users/YasirSuliman/OneDrive%20-%20Korm%C3%A1nyzati%20Informatikai%20Fejleszt%C3%A9si%20%C3%9Cgyn%C3%B6ks%C3%A9g/Desktop/codes.jpg)
