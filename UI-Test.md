@@ -45,10 +45,12 @@ Before running a recorded test, make sure the initial conditions are the same as
 
 **2.2.4 Keyword Testing Approach**
 In keyword-driven tests, every action to be performed (a mouse click, keystroke, and so on) is described by a keyword.
-![capture-play-verify](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/captur-pla-verify.jpg)
-### 2.3 Evaluation
-All the tests had been done in Local Machine Host Windows 10 x64 Education Edition build 16299 Chrome browser Version 74.0.3729.131 (Official Build) (64-bit) Angular-CL Local server, were 100% Successful.
 
+![capture-play-verify](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/captur-pla-verify.jpg)
+
+### 2.3 Evaluation
+All the tests results were 100% Successful, The test cases had been done, in Local Machine Host Windows 10 (x64) Education Edition, build 16299, Chrome browser - Version 74.0.3729.131 (Official Build) (64-bit)- Angular-CL Local server.
+Further testing need to be done with different hosts, operating systems, and browsers.
 
 To be continue ....
 ***
