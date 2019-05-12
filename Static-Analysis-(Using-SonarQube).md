@@ -24,7 +24,7 @@ SonarQube analysis can be easily executed using SonarTS
 7. Age-recognition project should appear if the analysis was successful.
 
 ***
-> Please note that  You should work with our GitHub repository by creating a local clone (https://github.com/houssam98/FaceRecognition)
+> Please note that  You should work with our GitHub repository by creating a local clone (https://github.com/houssam98/IVT-FaceRecognition-Testing)
 
 # Analysis :
 
