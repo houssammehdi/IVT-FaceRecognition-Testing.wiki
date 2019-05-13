@@ -5,7 +5,8 @@ Behavioral Driven Development (BDD) is a software development approach that has 
 # Adding Tests
 
 Extended test files:
- * **about.component.spec.ts**
+
+##  about.component.spec.ts
      
   
  ` it('should render the href link', async(() =>`
@@ -24,7 +25,7 @@ Extended test files:
 
    -Checks the source of the image if it refers to the desired img source  
 
- * **detect.component.spec.ts**
+##  detect.component.spec.ts
 
 `it('should get json response from ', function() {`
       `component.getData_URL('https://res.cloudinary.com/demo/image/upload/w_200/lady.jpg');`
@@ -39,6 +40,7 @@ Extended test files:
       `expect(component.url).toContain("https://cdn-images-1.medium.com/max/1600/1*tY2U95U5Tf_wyiFlvImPFw.png");`
       `expect(component.nbFaces).toBe(0);`
   `});`
+
  - calls the getData_URL with a picture of an object and confims that the APi response does not have a Face Number of Faces parameter is "0"
 
 
@@ -79,7 +81,7 @@ Extended test files:
 
 
 
-* **identify.component.spec.ts **
+##  identify.component.spec.ts
 
  `it('should handle Url Input', () => {`
   
@@ -103,7 +105,7 @@ Extended test files:
 -Confirm file name in the url
 
 
--  **rectangle.component.spec.ts **
+## rectangle.component.spec.ts 
 
 
 `it('should set nbFaces , width and height for the rectangle', () => {`
@@ -118,7 +120,8 @@ Extended test files:
   `});`
 
   -checks if the parameters of the Rectangle are correctly set after method call
-* **train.component.spec.ts**
+
+## train.component.spec.ts
 
 `it ("should create group with given name and data" ,() => {`
    
@@ -135,7 +138,8 @@ Extended test files:
     `});`
 
 --checks if the group is using the API to identify subgroup correctly by getPerson
- - **data.service.spec.ts**
+
+##  data.service.spec.ts
 
 	 
 
@@ -151,9 +155,9 @@ Extended test files:
     	    `expect(app.title).toEqual('AgeRecognition');`
     	  `});`
 -Checks if the title of the Component is correct
-* **app.component.spec.ts**
 
-  
+
+## app.component.spec.ts
 
 	    it('should render "Face API" header ', async(()=> {
 	        const fixture = TestBed.createComponent(AppComponent);
@@ -172,4 +176,7 @@ For modern web application development, having [dozens](http://en.wikipedia.org/
 _We used_ :
 
  **ng test --no-watch --code-coverage** 
-![Console log](https://github.com/azeghost/ivt-lab/blob/master/59955994_1029319353943805_7498905653482618880_n.png?raw=true)![Summary Code coverage Report ](https://github.com/azeghost/ivt-lab/blob/master/summary.png?raw=true)
+
+![cov](https://i.imgur.com/LqN5ezn.png)
+
+![coverage](https://i.imgur.com/ncjD2Nl.png)
