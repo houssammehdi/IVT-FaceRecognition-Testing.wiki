@@ -23,6 +23,8 @@ To be continue ....
 
 ## 2- [IVT-FaceRecognition](https://github.com/houssam98/FaceRecognition) Software Testing Development.
 ### 2.1 Planing
+As the current project is a small school project, we used a simple testing development plan, from three stages only, as shown below.
+ 
 **2.1.1 Requirements, and Specifications**
 Based on [Client story](https://github.com/houssam98/IVT-FaceRecognition-Testing/wiki), 
 and The GUI testing specifications **in the scope of ** creating integrated, and dynamic verification of GUI behavior test cases within the concept of black box testing. So, there is no need for further information about the internal structure or the implemented classes. 
