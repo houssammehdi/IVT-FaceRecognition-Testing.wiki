@@ -1,3 +1,9 @@
+# What is BDD testing?
+
+Behavioral Driven Development (BDD) is a software development approach that has evolved from TDD (Test Driven Development). It differs by being written in a shared language, which improves communication between tech and non-tech teams and stakeholders. In both development approaches, tests are written ahead of the code, but in BDD, tests are more user-focused and based on the system’s behavior.
+
+# Adding Tests
+
 Extended test files:
  * **about.component.spec.ts**
      
@@ -69,7 +75,7 @@ Extended test files:
 	      
 	-checks if header contains "Face API"
 
-**Code Coverage** 
+# **Code Coverage** 
 
 _Description_:  
 For modern web application development, having [dozens](http://en.wikipedia.org/wiki/Test-driven_development) of unit tests is not enough anymore. The actual [code coverage](http://en.wikipedia.org/wiki/Code_coverage) of those tests would reveal if the application is thoroughly stressed or not. For tests written using the famous [Jasmine](http://jasmine.github.io/) test library, an easy way to have the coverage report is via [Istanbul](http://gotwarlost.github.io/istanbul/) and [Karma](http://karma-runner.github.io/).
