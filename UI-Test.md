@@ -26,7 +26,7 @@ To be continue ....
 As the current project is a small school project, we used a simple testing development plan, from three stages only, as shown below.
  
 **2.1.1 Requirements, and Specifications**
-As a first step to get familiar with the project, read the documentation, try to run the project, do some basic testing (as the project has a UI) based on [Client story](https://github.com/houssam98/IVT-FaceRecognition-Testing/wiki), creating UI tests (Selenium, Sikuli, Appium...), and formulate the GUI testing specifications _in the scope of_ creating integrated test cases for the dynamic verification of GUI behavior, within the concept of black box testing. So, there is no need for further information about the internal structure or the implemented classes. 
+As a first step to get familiar with the project, read the documentation, try to run the project, do some basic testing (as the project has a UI) based on [Client story](https://github.com/houssam98/IVT-FaceRecognition-Testing/wiki), creating UI tests (Selenium, Sikuli, Appium...), and formulate the GUI testing specifications _in the scope of_ creating integrated test cases for the dynamic verification of GUI behavior, within the concept of black box testing. So, there is no need for further information about the internal structure or the implementation classes. 
 
 ### 2.2 Implementation and Execution
 
