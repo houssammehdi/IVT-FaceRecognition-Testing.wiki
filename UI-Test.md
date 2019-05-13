@@ -57,7 +57,7 @@ All local machine test results manually, and automated were [100% Successful](ht
 Further testing need to be done with different hosts, operating systems, web-servers, browsers, and screen resolutions.
 Due to the current local server running environment the [cloud cross browsers test did not work.](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/CrossBrowsersTest.jpg)
 
-### 2.2.1 Conclusions and Suggestions 
+### 2.3.1 Conclusions and Suggestions 
 **Conclusions** All the created structured script library for testing, those tests can be reused smoothly and automated latter any time smoothly by changing the parameters and variables at the chosen check-points as we work with normal libraries API. Even more complete parameters/variable data-sets can be used,Thanks for automation, as first step for Data-driven testing approach.
 **Recommendation** All test cases can be wrapped into one test suit, to be done latter after launching the project to a web-server. Data-driven testing approach can also be done, and test project complete database can be generated and documented. Even more advanced Model-testing approach can be implemented -----> 
 To be continue ....
