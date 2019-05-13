@@ -52,8 +52,8 @@ In keyword-driven tests, every action to be performed (a mouse click, keystroke,
 ![capture-play-verify](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/captur-pla-verify.jpg)
 
 ### 2.3 Evaluation
-All the tests results were 100% Successful, The test cases had been done, in Local Machine Host Windows 10 (x64) Education Edition, build 16299, Chrome browser - Version 74.0.3729.131 (Official Build) (64-bit)- Angular-CL Local server.
-Further testing need to be done with different hosts, operating systems, web-servers, and browsers.
+All the tests results were 100% Successful, The test cases had been done, in Local Machine Host Windows 10 (x64) Education Edition, build 16299, Angular-CL Local server - Chrome browser - Version 74.0.3729.131 (Official Build) (64-bit), and 1366x768 pixl screen resolution.
+Further testing need to be done with different hosts, operating systems, web-servers, browsers, and screen resolutions.
 
 To be continue ....
 ***
