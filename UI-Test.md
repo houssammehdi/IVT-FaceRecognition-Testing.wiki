@@ -59,7 +59,7 @@ Further testing need to be done with different hosts, operating systems, web-ser
 Due to the current local server running environment the [cloud cross browsers test did not work.](https://github.com/YasirKubarah/IVT-FaceRecognition-Testing-1/blob/master/UI%20Testing%20scripts/CrossBrowsersTest.jpg)
 
 ### 2.2.1 Conclusions and Suggestions 
-All the created structured library for testing, those tests can any time smoothly automated latter smoothly by changing the parameters and variables at the chosen check-points. Even more complete parameters/variable data-sets can be used,Thanks for automation, Recommended that all test cases wrapped into one test suit to be done after launching the project to a web-server. Data-driven tests can also be done and test project database can be generated and documented or even more advanced Modeling testing approach -----> 
+All the created structured script library for testing, those tests can any time smoothly automated latter smoothly by changing the parameters and variables at the chosen check-points. Even more complete parameters/variable data-sets can be used,Thanks for automation, Recommended that all test cases wrapped into one test suit to be done after launching the project to a web-server. Data-driven tests can also be done and test project database can be generated and documented or even more advanced Modeling testing approach -----> 
 To be continue ....
 ***
 **Appendix:**
