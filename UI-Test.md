@@ -62,7 +62,7 @@ Due to the current local server running environment the [cloud cross browsers te
 **Recommendation** All test cases can be wrapped into one test suit, to be done latter after launching the project to a web-server. Data-driven testing approach can also be done, and test project complete database can be generated and documented. Even more advanced Model-testing approach can be implemented -----> 
 To be continue ....
 ***
-**Appendix:**
+## **Appendix:**
 
 Some of the [IVT-FaceRecognition-Testing](https://github.com/houssam98/IVT-FaceRecognition-Testing) scripts, log files, reports, and multimedia can be found [here ](https://github.com/houssam98/IVT-FaceRecognition-Testing/tree/master/UI%20Testing%20scripts)
 ***
